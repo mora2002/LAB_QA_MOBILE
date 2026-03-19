@@ -97,7 +97,7 @@ public class SauceMobileDriver implements DriverSource {
         opts.setAppActivity(appActivity);
 
         // extras
-        opts.amend("appium:noReset", true);
+        opts.amend("appium:noReset", false);
         opts.amend("appium:autoGrantPermissions", true);
         opts.amend("appium:newCommandTimeout", 400);
         opts.amend("appium:waitForIdleTimeout", 3);

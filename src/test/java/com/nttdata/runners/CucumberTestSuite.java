@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
         plugin = {"pretty"},
         features = "src/test/resources/features",
         glue = "com.nttdata.stepsdefinitions",
-        tags ="@Login1"
+        tags = "@CarritoTest"
 )
 public class CucumberTestSuite {
 }
